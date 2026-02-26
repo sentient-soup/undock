@@ -83,7 +83,7 @@ namespace Undock
 
             _shellHookManager = new ShellHookManager(Handle, _taskbarHider);
 
-            _overlayManager = new OverlayManager();
+            _overlayManager = new OverlayManager(_taskbarHider);
         }
 
         private void OnHotkeyPressed()

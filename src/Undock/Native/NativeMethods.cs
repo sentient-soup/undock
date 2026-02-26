@@ -142,6 +142,31 @@ internal static class NativeMethods
     public static extern int SetWindowCompositionAttribute(
         IntPtr hwnd, ref WINDOWCOMPOSITIONATTRIBDATA data);
 
+    // ── Window capture / geometry ───────────────────────────────────────
+
+    [DllImport("user32.dll", SetLastError = true)]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    public static extern bool PrintWindow(IntPtr hwnd, IntPtr hdcBlt, uint nFlags);
+
+    [DllImport("user32.dll", SetLastError = true)]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    public static extern bool GetWindowRect(IntPtr hWnd, out RECT lpRect);
+
+    [DllImport("user32.dll", SetLastError = true)]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    public static extern bool SystemParametersInfo(
+        uint uiAction, uint uiParam, ref RECT pvParam, uint fWinIni);
+
+    // ── Mouse input ───────────────────────────────────────────────────
+
+    [DllImport("user32.dll")]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    public static extern bool SetCursorPos(int X, int Y);
+
+    [DllImport("user32.dll")]
+    public static extern void mouse_event(
+        uint dwFlags, int dx, int dy, uint dwData, IntPtr dwExtraInfo);
+
     // ── Shell icon extraction ────────────────────────────────────────
 
     [DllImport("shell32.dll", CharSet = CharSet.Unicode, PreserveSig = false)]
@@ -256,6 +281,12 @@ internal struct SIZE
 {
     public int cx;
     public int cy;
+}
+
+[StructLayout(LayoutKind.Sequential)]
+internal struct RECT
+{
+    public int Left, Top, Right, Bottom;
 }
 
 [ComImport, Guid("bcc18b79-ba16-442f-80c4-8a59c30c463b"), InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]

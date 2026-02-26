@@ -51,6 +51,20 @@ internal static class NativeConstants
     public const uint WLAN_API_VERSION_2_0 = 2;
     public const int WLAN_INTF_OPCODE_CURRENT_CONNECTION = 7;
 
+    // PrintWindow flags
+    public const uint PW_RENDERFULLCONTENT = 0x00000002;
+
+    // Work area
+    public const uint SPI_GETWORKAREA = 0x0030;
+    public const uint SPI_SETWORKAREA = 0x002F;
+    public const uint SPIF_SENDCHANGE = 0x0002;
+
+    // mouse_event flags
+    public const uint MOUSEEVENTF_LEFTDOWN = 0x0002;
+    public const uint MOUSEEVENTF_LEFTUP = 0x0004;
+    public const uint MOUSEEVENTF_RIGHTDOWN = 0x0008;
+    public const uint MOUSEEVENTF_RIGHTUP = 0x0010;
+
     // DWM composition
     public const int WCA_ACCENT_POLICY = 19;
     public const int ACCENT_ENABLE_ACRYLICBLURBEHIND = 4;

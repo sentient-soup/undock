@@ -16,13 +16,14 @@ internal sealed class OverlayManager : IDisposable
     private readonly DevicePanel _device = new();
     private readonly SearchPanel _search = new();
     private readonly NotificationsPanel _notifications = new();
-    private readonly TrayPanel _tray = new();
+    private readonly TrayPanel _tray;
 
     private readonly BasePanel[] _panels;
     private bool _visible;
 
-    public OverlayManager()
+    public OverlayManager(TaskbarHider? taskbarHider = null)
     {
+        _tray = new TrayPanel(taskbarHider);
         _panels = new BasePanel[] { _topBar, _device, _search, _notifications, _tray };
 
         foreach (var panel in _panels)
