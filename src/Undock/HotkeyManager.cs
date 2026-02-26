@@ -1,6 +1,6 @@
-using Wice.Native;
+using Undock.Native;
 
-namespace Wice;
+namespace Undock;
 
 /// <summary>
 /// Registers a global Win+` hotkey via RegisterHotKey.

@@ -1,6 +1,6 @@
-using Wice.Native;
+using Undock.Native;
 
-namespace Wice;
+namespace Undock;
 
 /// <summary>
 /// Hides the Windows 11 taskbar using ShowWindow(SW_HIDE).

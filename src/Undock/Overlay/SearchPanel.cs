@@ -1,9 +1,9 @@
 using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Drawing.Text;
-using Wice.SystemInfo;
+using Undock.SystemInfo;
 
-namespace Wice.Overlay;
+namespace Undock.Overlay;
 
 /// <summary>
 /// Center panel: app search with TextBox + scrollable results list.

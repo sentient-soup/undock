@@ -1,7 +1,7 @@
 using System.Drawing;
 using Windows.Media.Control;
 
-namespace Wice.SystemInfo;
+namespace Undock.SystemInfo;
 
 internal readonly record struct MediaStatus(
     string Title,

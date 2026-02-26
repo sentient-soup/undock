@@ -1,9 +1,9 @@
 using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Drawing.Text;
-using Wice.Native;
+using Undock.Native;
 
-namespace Wice.Overlay;
+namespace Undock.Overlay;
 
 /// <summary>
 /// Shared base class for all overlay panels.

@@ -1,4 +1,4 @@
-namespace Wice.Native;
+namespace Undock.Native;
 
 internal static class NativeConstants
 {

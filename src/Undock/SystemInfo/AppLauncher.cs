@@ -1,8 +1,8 @@
 using System.Drawing;
 using System.Runtime.InteropServices;
-using Wice.Native;
+using Undock.Native;
 
-namespace Wice.SystemInfo;
+namespace Undock.SystemInfo;
 
 internal sealed class AppEntry
 {

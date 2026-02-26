@@ -1,8 +1,8 @@
 using System.Runtime.InteropServices;
-using Wice.Native;
-using Wice.Overlay;
+using Undock.Native;
+using Undock.Overlay;
 
-namespace Wice
+namespace Undock
 {
     internal static class Program
     {

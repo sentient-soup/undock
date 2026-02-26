@@ -1,8 +1,8 @@
 using System.Runtime.InteropServices;
 using System.Text;
-using Wice.Native;
+using Undock.Native;
 
-namespace Wice.SystemInfo;
+namespace Undock.SystemInfo;
 
 internal readonly record struct WifiStatus(
     string Ssid,

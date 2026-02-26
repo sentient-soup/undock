@@ -1,6 +1,6 @@
 using System.Drawing;
 
-namespace Wice.Overlay;
+namespace Undock.Overlay;
 
 /// <summary>
 /// Bottom bar: system tray (placeholder).

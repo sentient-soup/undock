@@ -1,6 +1,6 @@
 using System.Net.NetworkInformation;
 
-namespace Wice.SystemInfo;
+namespace Undock.SystemInfo;
 
 internal readonly record struct NetworkStatus(
     bool HasEthernet,

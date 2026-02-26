@@ -1,8 +1,8 @@
 using System.Drawing;
-using Wice.Native;
-using Wice.SystemInfo;
+using Undock.Native;
+using Undock.SystemInfo;
 
-namespace Wice.Overlay;
+namespace Undock.Overlay;
 
 /// <summary>
 /// Coordinates showing, hiding, positioning, and dismissal of all 5 overlay panels.

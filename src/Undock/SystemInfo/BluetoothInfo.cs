@@ -1,6 +1,6 @@
 using Windows.Devices.Radios;
 
-namespace Wice.SystemInfo;
+namespace Undock.SystemInfo;
 
 internal readonly record struct BluetoothStatus(
     bool IsAvailable,

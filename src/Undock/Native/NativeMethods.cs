@@ -1,6 +1,6 @@
 using System.Runtime.InteropServices;
 
-namespace Wice.Native;
+namespace Undock.Native;
 
 internal static class NativeMethods
 {

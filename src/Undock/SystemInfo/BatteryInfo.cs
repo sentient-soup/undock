@@ -1,6 +1,6 @@
-using Wice.Native;
+using Undock.Native;
 
-namespace Wice.SystemInfo;
+namespace Undock.SystemInfo;
 
 internal readonly record struct BatteryStatus(
     int Percent,

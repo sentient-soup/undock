@@ -1,7 +1,7 @@
 using System.Runtime.InteropServices;
 using System.Text;
 
-namespace Wice.SystemInfo;
+namespace Undock.SystemInfo;
 
 internal sealed class UsbDevice
 {

@@ -1,9 +1,9 @@
 using System.Diagnostics;
 using System.Drawing;
 using System.Drawing.Drawing2D;
-using Wice.SystemInfo;
+using Undock.SystemInfo;
 
-namespace Wice.Overlay;
+namespace Undock.Overlay;
 
 /// <summary>
 /// Top status bar: left=datetime, center=media, right=battery+power.
