@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(cd \"C:/repos/claude/wice\" && dotnet build src/Wice/Wice.csproj 2>&1)",
+      "Bash(cd /c/repos/claude/wice && dotnet clean src/Wice/Wice.csproj -q 2>&1 && dotnet build src/Wice/Wice.csproj 2>&1)",
+      "Bash(cd /c/repos/claude/wice && dotnet build src/Wice/Wice.csproj 2>&1)"
+    ]
+  }
+}
